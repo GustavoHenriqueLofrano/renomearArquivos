@@ -1,4 +1,4 @@
-# Um script Python simples para limpar e padronizar nomes de arquivos em um diretório.
+Um script Python simples para limpar e padronizar nomes de arquivos em um diretório.
 
 ## Funcionalidades
 - Remove acentos e caracteres especiais
